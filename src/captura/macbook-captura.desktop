@@ -1,0 +1,31 @@
+[Desktop Entry]
+Type=Application
+Name=Captura de Tela
+Comment=Capture a tela, uma janela ou uma área, ou grave a tela
+Exec=macbook-captura --barra
+X-KDE-Shortcuts=Print
+Icon=applets-screenshooter
+Categories=Utility;Graphics;
+Keywords=captura;print;screenshot;gravar tela;imprimir tela;
+StartupWMClass=macbook-captura
+Actions=Tela;Area;TelaCopiar;AreaCopiar;
+
+[Desktop Action Tela]
+Name=Capturar a Tela Inteira
+Exec=macbook-captura --tela
+X-KDE-Shortcuts=Shift+Print
+
+[Desktop Action Area]
+Name=Capturar Parte da Tela
+Exec=macbook-captura --area
+X-KDE-Shortcuts=Meta+Shift+Print
+
+[Desktop Action TelaCopiar]
+Name=Copiar a Tela Inteira
+Exec=macbook-captura --tela --copiar
+X-KDE-Shortcuts=Ctrl+Shift+Print
+
+[Desktop Action AreaCopiar]
+Name=Copiar Parte da Tela
+Exec=macbook-captura --area --copiar
+X-KDE-Shortcuts=Ctrl+Meta+Shift+Print
