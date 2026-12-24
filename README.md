@@ -6,6 +6,8 @@ Capturas e gravações de tela com os atalhos do Mac, janela com sombra, barra d
 
 Faz parte do **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, que dá o jeito do Mac a qualquer computador com Ubuntu 24.04, principalmente aos Macs antigos. O desenvolvimento acontece no `pomar-os`; este repositório é uma cópia sincronizada a cada versão, para quem quer estudar ou reaproveitar só este programa.
 
+![Captura de Tela](https://raw.githubusercontent.com/Pomar-OS/pomar-os/main/docs/imagens/captura-de-tela.webp)
+
 ## O que faz
 
 - ⌘⇧3 tela inteira; ⌘⇧4 área com as medidas; Espaço passa para janela, salva com cantos arredondados e sombra
