@@ -27,6 +27,10 @@ try:
 except ImportError:
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'comum'))
     import marca
+try:
+    import som                        # comum/som.py: sons do sistema (Ajustes ▸ Som)
+except ImportError:
+    som = None
 from PyQt5.QtCore import (QByteArray, QEasingCurve, QMimeData, QPoint, QPointF, QProcess, QPropertyAnimation, QRect,
                           QRectF, QSize, QStandardPaths, QTimer, QUrl, Qt, pyqtSignal)
 from PyQt5.QtGui import (QColor, QCursor, QDrag, QFont, QFontMetrics, QIcon, QImage, QPainter, QPainterPath,
@@ -97,7 +101,13 @@ def fora_da_dock(w):
 
 
 def tocar_som():
-    if not SOM or os.environ.get('MACBOOK_CAPTURA_MUDO'):
+    """O obturador da captura de tela (som do tema da marca; respeita Ajustes ▸ Som ▸ efeitos da interface)."""
+    if os.environ.get('MACBOOK_CAPTURA_MUDO'):
+        return
+    if som is not None:
+        som.tocar('screen-capture')
+        return
+    if not SOM:
         return
     for p in ('pw-play', 'paplay'):
         if shutil.which(p):
